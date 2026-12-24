@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.1.2](https://github.com/milkyware/wam-cli/compare/v0.1.1...v0.1.2) (2026-12-24)
+
+
+### 🧹 Maintenance
+
+* **deps:** update actions/setup-dotnet action to v6.1.0 ([#78](https://github.com/milkyware/wam-cli/issues/78)) ([8495936](https://github.com/milkyware/wam-cli/commit/84959363eaa7a20261218bdf961d5285f6c1acf2))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.2 ([#79](https://github.com/milkyware/wam-cli/issues/79)) ([6901d1e](https://github.com/milkyware/wam-cli/commit/6901d1e8eca6a563ffbc74d13a8ac3e748338421))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.3 ([#83](https://github.com/milkyware/wam-cli/issues/83)) ([09936ec](https://github.com/milkyware/wam-cli/commit/09936ec3e93900fdba1554a76b8000e49cc07f42))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.4 ([#84](https://github.com/milkyware/wam-cli/issues/84)) ([d566c69](https://github.com/milkyware/wam-cli/commit/d566c692bc198cd807a0a063d7b98b7a5e666c04))
+* **deps:** update azure-ad-microsoft-authentication-library-for-dotnet monorepo to 4.92.0 ([#76](https://github.com/milkyware/wam-cli/issues/76)) ([042329c](https://github.com/milkyware/wam-cli/commit/042329c8f8f25a393c117b23b66462adea9fc209))
+* **deps:** update azure-ad-microsoft-authentication-library-for-dotnet monorepo to 4.93.0 ([#87](https://github.com/milkyware/wam-cli/issues/87)) ([b47741c](https://github.com/milkyware/wam-cli/commit/b47741c6dc7a95030723ab76a39ae2ad2ee28962))
+* **deps:** update dependency coverlet.mtp to 10.1.1 ([#81](https://github.com/milkyware/wam-cli/issues/81)) ([f95118a](https://github.com/milkyware/wam-cli/commit/f95118aa72842ac71fbcbdf6139dde42fe575665))
+* **deps:** update dependency microsoft.testing.platform to 2.5.3 ([#90](https://github.com/milkyware/wam-cli/issues/90)) ([3392f78](https://github.com/milkyware/wam-cli/commit/3392f783d6008ecb1625c1189d4d7567b340157a))
+* **deps:** update dependency serilog.extensions.logging to 11.0.1 ([#88](https://github.com/milkyware/wam-cli/issues/88)) ([c8827de](https://github.com/milkyware/wam-cli/commit/c8827de077b25ed95ee65075adcbd87ef3af370a))
+* **deps:** update dependency serilog.extensions.logging to v11 ([#82](https://github.com/milkyware/wam-cli/issues/82)) ([ce9a65f](https://github.com/milkyware/wam-cli/commit/ce9a65fd25802d83335fd81428078e65d8ca3aa0))
+* **deps:** update dependency serilog.sinks.console to 6.1.2 ([#89](https://github.com/milkyware/wam-cli/issues/89)) ([89edbad](https://github.com/milkyware/wam-cli/commit/89edbad9af511e6c3e440a97d451c8c03618f174))
+* **deps:** update dependency xunit.v3.mtp-v2 to 4.0.3 ([#80](https://github.com/milkyware/wam-cli/issues/80)) ([a684a80](https://github.com/milkyware/wam-cli/commit/a684a80f5bba35f98adfebb37774cebf7a39b784))
+* **deps:** update dependency xunit.v3.mtp-v2 to 4.0.4 ([#91](https://github.com/milkyware/wam-cli/issues/91)) ([fdd67c9](https://github.com/milkyware/wam-cli/commit/fdd67c9f28f01e8e8504cf8210a6fb169f7011a4))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#92](https://github.com/milkyware/wam-cli/issues/92)) ([6825221](https://github.com/milkyware/wam-cli/commit/6825221af5ead91ecc2667ca7a65a4d939de1a6c))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#93](https://github.com/milkyware/wam-cli/issues/93)) ([b273adf](https://github.com/milkyware/wam-cli/commit/b273adf656fb4e7054b90a207e870f08457bee74))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#94](https://github.com/milkyware/wam-cli/issues/94)) ([49012ce](https://github.com/milkyware/wam-cli/commit/49012ce8d3e828fb1c06c5b89831980629dcc633))
+* set release-please to full semver ([#86](https://github.com/milkyware/wam-cli/issues/86)) ([a322aa3](https://github.com/milkyware/wam-cli/commit/a322aa38a70626b5822c926e6e4d854ac5e8e32f))
+
 ## [0.1.1](https://github.com/milkyware/wam-cli/compare/v0.1.0...v0.1.1) (2026-11-05)
 
 
